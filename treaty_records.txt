@@ -1,0 +1,18 @@
+ROOMMATE PEACE TREATY - SAVED RECORDS
+
+ROOMMATES (3)
+1. Prarthana | prarthana@abc.com | Room A
+2. Jayasree | 555-0142 | Room B
+3. Nikhitha | nik@peace.org | Room C
+
+CHORES (4)
+1. Vacuum Living Room Rug | PENDING | Prarthana
+2. Empty Kitchen Trash & Recycling | COMPLETED | Jayasree
+3. Clean Bathroom & Restock Towels | PENDING | Nikhitha
+4. clean the room | PENDING | Jayasree
+
+EXPENSES (4)
+1. High-Speed Fiber Internet | $60.00 | Prarthana
+2. Apartment Groceries & Snacks | $125.50 | Jayasree
+3. Dishwashing Soap & Paper Towels | $18.75 | Nikhitha
+4. Dishwashing Soap & Paper Towels + Apartment Groceries & Snacks | $144.25 | Nikhitha & Jayasree
